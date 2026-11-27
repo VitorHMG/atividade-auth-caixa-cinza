@@ -7,7 +7,7 @@ Esta atividade documenta testes caixa cinza para autenticação por e-mail e sen
 
 **Aluno:** [SEU NOME]  
 **Data da execução:** [AAAA-MM-DD]  
-**Repositório público:** [LINK]
+**Repositório público:** https://github.com/VitorHMG/atividade-auth-caixa-cinza
 
 ## Objetivo da Atividade
 Configurar autenticação por e-mail no Supabase, enviar requisições HTTP pelo Postman, validar respostas e registrar os resultados observados.
@@ -41,12 +41,12 @@ Inclua capturas reais em prints/. Oculte chaves e credenciais:
 
 | Variável | Descrição | Valor neste repositório |
 |---|---|---|
-| base_url | URL do projeto | https://SEU-PROJETO.supabase.co |
+| base_url | URL do projeto | https://xyufayiumaeugdydefjw.supabase.co |
 | api_key | Chave pública adequada às chamadas de cliente | preencher apenas localmente |
 | email | E-mail de teste | preencher apenas localmente |
 | password | Senha de teste | preencher apenas localmente |
 
-Importe postman/environment-local.json para começar: URL e chave publicável já estão preenchidas; informe localmente o e-mail e a senha do usuário que você criar. Esse arquivo está no .gitignore. Use environment-template.json ao preparar uma cópia para compartilhar; não versione exportação com valores reais.
+Importe postman/environment-template.json e preencha localmente a chave publicável (sb_publishable_...), o e-mail e a senha do usuário criado. A chave, o e-mail e a senha não devem ser enviados ao repositório. O arquivo environment-local.json pode ser criado localmente para guardar as variáveis e é ignorado pelo .gitignore.
 
 ## Configuração das Requisições
 - **Método:** POST
@@ -57,7 +57,7 @@ Importe postman/environment-local.json para começar: URL e chave publicável j�
 | Header | Valor |
 |---|---|
 | apikey | {{api_key}} |
-| Authorization | Bearer {{api_key}} (exigido pelo enunciado; confirme compatibilidade com a chave do projeto) |
+| Authorization | Bearer {{api_key}} (exigido pelo enunciado; use a chave publicável ou a chave anon legada) |
 | Content-Type | application/json |
 
 Body do login válido:
