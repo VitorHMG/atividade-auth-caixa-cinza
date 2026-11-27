@@ -1,0 +1,7 @@
+# Nunca publicar credenciais ou exportações locais do Postman
+postman/environment*.json
+!postman/environment-template.json
+.env
+.env.*
+*.secret
+
