@@ -1,0 +1,34 @@
+{
+  "id": "d491fc48-42e3-4d73-a4db-cf75fb463ce6",
+  "name": "Supabase Auth - local",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "https://xyufayiumaeugdydefjw.supabase.co",
+      "enabled": true
+    },
+    {
+      "key": "api_key",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "email",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "password",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "run_id",
+      "value": "execucao-001",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment",
+  "_postman_exported_using": "Postman"
+}
+
